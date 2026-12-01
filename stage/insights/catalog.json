@@ -1,7 +1,7 @@
 {
   "version": 1,
   "collection": "After Hours / Reading Notes",
-  "updated": "2026-11-15",
+  "updated": "2026-12-01",
   "items": [
     {
       "slug": "conversazioni-cruciali",
@@ -203,6 +203,57 @@
       "finished": "2026-11-14",
       "rating": 6.5,
       "ratingStars": 3.25
+    },
+    {
+      "slug": "dritto-al-sodo",
+      "bookId": "dritto-al-sodo",
+      "title": "Dritto al sodo",
+      "subtitle": "Come scegliere ciò che conta e vivere felici",
+      "author": "Greg McKeown",
+      "year": 2020,
+      "field": "Management · Decisioni · Produttività",
+      "description": "La disciplina dell'Essenzialismo: selezione delle priorità, compromessi, confini e progettazione dell'esecuzione. Venti capitoli, appendice sulla leadership, analisi critica e ripasso.",
+      "chapters": 20,
+      "sections": 7,
+      "readingStatus": "Terminato",
+      "label": "READING NOTES / 005",
+      "updated": "2026-12-01",
+      "status": "preview",
+      "ideas": 10,
+      "remember": 20,
+      "heroLead": "Dritto",
+      "heroEmphasis": "al sodo.",
+      "coverLines": [
+        "Dritto",
+        "al sodo."
+      ],
+      "coverTagline": "La disciplina di scegliere ciò che conta.",
+      "editionLabel": "De Agostini · 2020 · Originale 2014",
+      "framework": [
+        {
+          "label": "ESSENZA",
+          "text": "Scegliere",
+          "anchor": "capitolo-2"
+        },
+        {
+          "label": "ESPLORA",
+          "text": "Discernere",
+          "anchor": "capitolo-5"
+        },
+        {
+          "label": "ELIMINA",
+          "text": "Proteggere",
+          "anchor": "capitolo-10"
+        },
+        {
+          "label": "AGISCI",
+          "text": "Realizzare",
+          "anchor": "capitolo-15"
+        }
+      ],
+      "finished": "2026-12-01",
+      "rating": 8,
+      "ratingStars": 4
     }
   ]
 }
