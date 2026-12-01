@@ -119,7 +119,7 @@ window.CARDUX_BOOKS = {
       year: 1949,
       started: "2026-10-31",
       finished: "2026-11-04",
-      rating: 8.5,
+      rating: 9,
       cover: { bg:"#c45140", ink:"#fff6e8", accent:"#492523", motif:"eye" }
     }
   ]
