@@ -8,8 +8,9 @@
    An editionLabel can specify the edition actually being read.
 */
 window.CARDUX_BOOKS = {
-  updated: "2026-11-25",
-  reading: [
+  updated: "2026-12-01",
+  reading: [],
+  finished: [
     {
       id: "dritto-al-sodo",
       title: "Dritto al sodo",
@@ -19,10 +20,10 @@ window.CARDUX_BOOKS = {
       editionLabel: "De Agostini",
       description: "Un metodo per scegliere con disciplina le poche attività che meritano tempo ed energie, e per togliere dal calendario ciò che le distrae.",
       started: "2026-11-24",
+      finished: "2026-12-01",
+      rating: 8,
       cover: { bg:"#31475c", ink:"#f4efe6", accent:"#d2b48a", motif:"steps" }
-    }
-  ],
-  finished: [
+    },
     {
       id: "la-mia-storia",
       title: "La mia storia",
@@ -68,7 +69,7 @@ window.CARDUX_BOOKS = {
       year: 2010,
       started: "2026-10-10",
       finished: "2026-10-17",
-      rating: 8,
+      rating: 9,
       cover: { bg:"#444b45", ink:"#f6eddb", accent:"#d4b786", motif:"seal" }
     },
     {
