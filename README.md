@@ -2,9 +2,7 @@
 
 Diario personale di lettura Kindle di Massimo Cardolicchio.
 
-**Sito pubblico:** https://cardux.it/books/
-
-La pagina pubblica viene sincronizzata dal repository sorgente a `hellocardux/carduxdotit` tramite GitHub Actions, con controllo orario e avvio manuale. GitHub Pages resta disponibile come copia tecnica; l'indirizzo canonico è `https://cardux.it/books/`.
+**Sito pubblico:** https://hellocardux.github.io/books-library/
 
 ## Versioni
 
