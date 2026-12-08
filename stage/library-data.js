@@ -8,9 +8,22 @@
    An editionLabel can specify the edition actually being read.
 */
 window.CARDUX_BOOKS = {
-  updated: "2026-12-01",
+  updated: "2026-12-08",
   reading: [],
   finished: [
+    {
+      id: "mala",
+      title: "Mala",
+      subtitle: "Roma criminale",
+      author: "Francesca Fagnani",
+      year: 2024,
+      editionLabel: "SEM",
+      description: "Un’inchiesta sulla criminalità organizzata a Roma: le bande della capitale, i traffici e l’omicidio di Fabrizio Piscitelli, detto Diabolik.",
+      started: "2026-12-04",
+      finished: "2026-12-08",
+      rating: 8,
+      cover: { bg:"#26485a", ink:"#f6efe3", accent:"#e7b634", motif:"rings" }
+    },
     {
       id: "dritto-al-sodo",
       title: "Dritto al sodo",
