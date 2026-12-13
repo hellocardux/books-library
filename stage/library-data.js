@@ -8,8 +8,19 @@
    An editionLabel can specify the edition actually being read.
 */
 window.CARDUX_BOOKS = {
-  updated: "2026-12-08",
-  reading: [],
+  updated: "2026-12-13",
+  reading: [
+    {
+      id: "isola-dei-pirati",
+      title: "L'isola dei pirati",
+      author: "Michael Crichton",
+      year: 2009,
+      editionLabel: "Garzanti",
+      description: "Un romanzo d’avventura ambientato nei Caraibi del 1665: il corsaro Charles Hunter e il suo equipaggio puntano al galeone spagnolo carico d’oro ancorato davanti all’isola di Matanceros.",
+      started: "2026-12-10",
+      cover: { bg:"#1f2125", ink:"#e1efee", accent:"#9e1f26", motif:"seal" }
+    }
+  ],
   finished: [
     {
       id: "mala",
