@@ -8,9 +8,20 @@
    An editionLabel can specify the edition actually being read.
 */
 window.CARDUX_BOOKS = {
-  updated: "2026-12-15",
+  updated: "2026-12-18",
   reading: [],
   finished: [
+    {
+      id: "lo-scrivano-bartleby",
+      title: "Lo scrivano Bartleby",
+      author: "Herman Melville",
+      year: 1853,
+      description: "Un racconto ambientato a Wall Street: un avvocato assume uno scrivano che gradualmente si sottrae alle richieste di lavoro, mettendo in discussione le convenzioni dell’ufficio.",
+      started: "2026-12-18",
+      finished: "2026-12-18",
+      rating: 6.5,
+      cover: { bg:"#39413f", ink:"#f3ead8", accent:"#b7a17c", motif:"lines" }
+    },
     {
       id: "isola-dei-pirati",
       title: "L'isola dei pirati",
