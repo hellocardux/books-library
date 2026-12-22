@@ -16,7 +16,7 @@ window.CARDUX_BOOKS = {
       author: "Fedez",
       year: 2025,
       editionLabel: "Mondadori",
-      description: "Il racconto autobiografico di Fedez: la carriera musicale, la vita pubblica, la malattia e il rapporto con la fragilità e con la salute mentale.",
+      description: "Il libro autobiografico in cui Fedez ripercorre la sua vita privata e pubblica.",
       started: "2026-12-19",
       cover: { bg:"#e8e8e8", ink:"#191919", accent:"#616161", motif:"lines" }
     }
