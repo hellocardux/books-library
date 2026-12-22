@@ -8,8 +8,19 @@
    An editionLabel can specify the edition actually being read.
 */
 window.CARDUX_BOOKS = {
-  updated: "2026-12-18",
-  reading: [],
+  updated: "2026-12-22",
+  reading: [
+    {
+      id: "acqua-piu-profonda",
+      title: "L'acqua è più profonda di come sembra da sopra",
+      author: "Fedez",
+      year: 2025,
+      editionLabel: "Mondadori",
+      description: "Il racconto autobiografico di Fedez: la carriera musicale, la vita pubblica, la malattia e il rapporto con la fragilità e con la salute mentale.",
+      started: "2026-12-19",
+      cover: { bg:"#e8e8e8", ink:"#191919", accent:"#616161", motif:"lines" }
+    }
+  ],
   finished: [
     {
       id: "lo-scrivano-bartleby",
