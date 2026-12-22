@@ -9,7 +9,8 @@
 */
 window.CARDUX_BOOKS = {
   updated: "2026-12-22",
-  reading: [
+  reading: [],
+  finished: [
     {
       id: "acqua-piu-profonda",
       title: "L'acqua è più profonda di come sembra da sopra",
@@ -18,10 +19,10 @@ window.CARDUX_BOOKS = {
       editionLabel: "Mondadori",
       description: "Il libro autobiografico in cui Fedez ripercorre la sua vita privata e pubblica.",
       started: "2026-12-19",
+      finished: "2026-12-22",
+      rating: 5,
       cover: { bg:"#e8e8e8", ink:"#191919", accent:"#616161", motif:"lines" }
-    }
-  ],
-  finished: [
+    },
     {
       id: "lo-scrivano-bartleby",
       title: "Lo scrivano Bartleby",
