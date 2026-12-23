@@ -8,8 +8,20 @@
    An editionLabel can specify the edition actually being read.
 */
 window.CARDUX_BOOKS = {
-  updated: "2026-12-22",
-  reading: [],
+  updated: "2026-12-23",
+  reading: [
+    {
+      id: "il-nome-della-rosa",
+      title: "Il nome della rosa",
+      author: "Umberto Eco",
+      year: 1980,
+      editionLabel: "Bompiani · edizione 2020",
+      description: "Un romanzo storico e investigativo ambientato in un’abbazia medievale nel 1327, tra fede, ragione e conoscenza.",
+      readingNote: "Da tempo aspettavo di leggere questo libro. È uno di quelli che, ancora prima di aprirli, senti che ti chiamano.",
+      started: "2026-12-23",
+      cover: { bg:"#453b31", ink:"#f4ead6", accent:"#bf9d65", motif:"seal" }
+    }
+  ],
   finished: [
     {
       id: "acqua-piu-profonda",
