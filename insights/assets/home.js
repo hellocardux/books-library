@@ -136,7 +136,12 @@
     const signal=document.querySelector(".hero-aside .signal");
     if(signal) signal.innerHTML=current.length?'<span class="status-dot" aria-hidden="true"></span> IN LETTURA':'NESSUNA LETTURA';
     const readingExtra=$("reading-extra");
-    if(readingExtra) readingExtra.textContent=current.length>1?"Altri "+(current.length-1)+" libri in lettura":'';
+    if(readingExtra) {
+      const readingNotes = [];
+      if(current[0] && current[0].readingNote) readingNotes.push(current[0].readingNote);
+      if(current.length>1) readingNotes.push("Altri "+(current.length-1)+" libri in lettura");
+      readingExtra.textContent=readingNotes.join(" · ");
+    }
     $("rating-chart").innerHTML=barChart(rated.slice().sort((a,b)=>b.rating-a.rating),b=>b.rating,10,()=>"/ 10");
     const maxDays=Math.max(1,...complete.map(b=>inclusiveDays(b.started,b.finished)));
     $("duration-chart").innerHTML=barChart(complete.slice().sort((a,b)=>b.finished.localeCompare(a.finished)),b=>inclusiveDays(b.started,b.finished),maxDays,n=>n===1?"giorno":"giorni");
